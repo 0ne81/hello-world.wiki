@@ -5,7 +5,7 @@
 * 리스트 2
 
 > 여기는 인용문입니다.
-` <- `백틱(backtick), '(작은따옴표)
+` <- ` `: 백틱(backtick), '(작은따옴표)
 
 ```
 public class HelloWorld {
